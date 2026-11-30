@@ -1,0 +1,8 @@
+{
+  "name": "Remix Magic Brew AI Boss",
+  "description": "AI marketing studio for Magic Brew Cafe \u0026 More — Brewed with magic. Generate posts, captions, hashtags, offers, posters, reel scripts, and campaign calendars in English, Marathi, and Hindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
