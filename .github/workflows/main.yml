@@ -26,7 +26,7 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Force Gradle 9.3.1 and build debug APK
+      - name: Force Gradle 9.9.2 and build debug APK
         run: |
           PROJECT_DIR="."
           if [ ! -f "build.gradle.kts" ] && [ -f "Magic/build.gradle.kts" ]; then
